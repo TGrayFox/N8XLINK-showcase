@@ -1,0 +1,6 @@
+flowchart LR
+  WEB["Web interface"] --> API["Next.js routes"]
+  EXT["Manifest V3 extension"] --> API
+  WEB --> LOCAL["Local browser state"]
+  API --> CLOUD["Supabase integration"]
+  CLOUD --> DATA["Saved links and related data"]

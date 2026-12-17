@@ -1,0 +1,14 @@
+{
+  "name": "N8XLINK-showcase",
+  "description": "Engineering showcase of N8XLINK: a private link organizer with a Next.js interface, Supabase integration and browser extension sources.",
+  "topics": [
+    "bookmarks",
+    "nextjs",
+    "react",
+    "typescript",
+    "supabase",
+    "browser-extension",
+    "software-architecture"
+  ],
+  "homepage": "https://ekn8xt.com"
+}
